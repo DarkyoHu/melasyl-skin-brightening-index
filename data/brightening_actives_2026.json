@@ -1,0 +1,27 @@
+{
+  "dataset": "Melasyl® Global Skin Brightening Index (2026)",
+  "publisher": "Melasyl® Skin Tech Lab",
+  "url": "https://melasyl.com/",
+  "tools_url": "https://melasyl.com/tools/",
+  "updated": "2026-12-01",
+  "actives": [
+    {"inci": "2-Mercaptonicotinoyl Glycine", "common_name": "Melasyl (2-MNG)", "pathway": "Melanin precursor trapping", "typical_pct": "0.5%", "ph_min": 5.0, "ph_max": 6.5, "eu_sccs": "Allowed (patented)", "china_nmpa": "Registered New Cosmetic Ingredient", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "Isobutylamido Thiazolyl Resorcinol", "common_name": "Thiamidol", "pathway": "Human tyrosinase inhibition", "typical_pct": "0.1-0.2%", "ph_min": 4.5, "ph_max": 6.0, "eu_sccs": "Allowed (patented)", "china_nmpa": "Approved New Ingredient", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "Phenylethyl Resorcinol", "common_name": "SymWhite 377", "pathway": "Tyrosinase inhibition", "typical_pct": "0.1-0.5%", "ph_min": 4.5, "ph_max": 6.0, "eu_sccs": "Allowed (typical <=0.5%)", "china_nmpa": "Capped at 0.5%", "asean": "Allowed (<=0.5%)", "us_fda": "Allowed cosmetic"},
+    {"inci": "4-Butylresorcinol", "common_name": "Rucinol", "pathway": "Tyrosinase & TRP-1 inhibition", "typical_pct": "0.1-0.5%", "ph_min": 4.5, "ph_max": 6.0, "eu_sccs": "Allowed (0.1-0.5%)", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed (<=0.5%)", "us_fda": "Allowed cosmetic"},
+    {"inci": "Tranexamic Acid", "common_name": "Tranexamic Acid", "pathway": "Plasminogen / VEGF suppression", "typical_pct": "2.0-5.0%", "ph_min": 4.5, "ph_max": 6.5, "eu_sccs": "Allowed cosmetic", "china_nmpa": "Allowed (typical 2-3%)", "asean": "Allowed (2-3%)", "us_fda": "Allowed cosmetic"},
+    {"inci": "Niacinamide", "common_name": "Vitamin B3", "pathway": "Melanosome transfer blockade", "typical_pct": "2.0-5.0%", "ph_min": 5.0, "ph_max": 6.8, "eu_sccs": "Allowed (no hard cap)", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "Alpha-Arbutin", "common_name": "Alpha-Arbutin", "pathway": "Competitive tyrosinase inhibition", "typical_pct": "0.5-2.0%", "ph_min": 5.0, "ph_max": 6.5, "eu_sccs": "Capped: 2.0% face / 0.5% body", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed (<=2%)", "us_fda": "Allowed cosmetic"},
+    {"inci": "Beta-Arbutin", "common_name": "Beta-Arbutin", "pathway": "Tyrosinase inhibition", "typical_pct": "1.0-7.0%", "ph_min": 5.0, "ph_max": 6.5, "eu_sccs": "Capped: 7.0% face (HQ <1ppm)", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed (HQ controlled)", "us_fda": "Allowed cosmetic"},
+    {"inci": "Kojic Acid", "common_name": "Kojic Acid", "pathway": "Copper-ion chelation", "typical_pct": "0.5-1.0%", "ph_min": 4.0, "ph_max": 5.5, "eu_sccs": "Capped: 1.0% face & hand", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed (<=1.0%)", "us_fda": "Allowed cosmetic"},
+    {"inci": "Ascorbic Acid", "common_name": "L-Ascorbic Acid", "pathway": "Dopaquinone reduction / ROS", "typical_pct": "10.0-20.0%", "ph_min": 2.5, "ph_max": 3.5, "eu_sccs": "Allowed", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "3-O-Ethyl Ascorbic Acid", "common_name": "Ethyl Ascorbic Acid", "pathway": "Amphiphilic antioxidant", "typical_pct": "1.0-3.0%", "ph_min": 4.5, "ph_max": 6.0, "eu_sccs": "Allowed", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "Ascorbyl Tetraisopalmitate", "common_name": "VC-IP", "pathway": "Lipophilic antioxidant & collagen", "typical_pct": "0.5-3.0%", "ph_min": 4.5, "ph_max": 6.5, "eu_sccs": "Allowed", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "Potassium Methoxysalicylate", "common_name": "4MSK", "pathway": "Melanin excretion & turnover", "typical_pct": "1.0-3.0%", "ph_min": 5.5, "ph_max": 6.5, "eu_sccs": "Allowed", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "Glabridin", "common_name": "Licorice Root Flavonoid", "pathway": "Tyrosinase & anti-erythema", "typical_pct": "0.05-0.2%", "ph_min": 5.0, "ph_max": 6.5, "eu_sccs": "Allowed", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "Undecylenoyl Phenylalanine", "common_name": "Sepiwhite MSH", "pathway": "MC1R receptor antagonism", "typical_pct": "0.5-2.0%", "ph_min": 5.0, "ph_max": 6.5, "eu_sccs": "Allowed", "china_nmpa": "Allowed (Special Reg)", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "Azelaic Acid", "common_name": "Azelaic Acid", "pathway": "Selective melanocyte inhibition", "typical_pct": "5.0-10.0%", "ph_min": 4.5, "ph_max": 5.5, "eu_sccs": "Allowed cosmetic (<=10%)", "china_nmpa": "Allowed cosmetic (<=10%)", "asean": "Allowed (<=10%)", "us_fda": "Cosmetic <=10%; Rx 15-20%"},
+    {"inci": "Glutathione", "common_name": "Glutathione", "pathway": "Pheomelanin shift / ROS", "typical_pct": "0.5-2.0%", "ph_min": 5.0, "ph_max": 6.5, "eu_sccs": "Allowed cosmetic", "china_nmpa": "Allowed cosmetic", "asean": "Allowed", "us_fda": "Allowed cosmetic"},
+    {"inci": "Hydroquinone", "common_name": "Hydroquinone", "pathway": "Melanocyte cytotoxicity", "typical_pct": "Prohibited OTC", "ph_min": 3.0, "ph_max": 4.0, "eu_sccs": "PROHIBITED (Annex II)", "china_nmpa": "PROHIBITED in cosmetics", "asean": "PROHIBITED", "us_fda": "Rx Only (OTC banned)"}
+  ]
+}
